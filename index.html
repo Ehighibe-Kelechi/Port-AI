@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      name="description"
+      content="Kelechi Ehighibe — Personal portfolio. Frontend developer, storyteller. Semantic HTML, responsive, SEO-friendly."
+    />
+    <title>Kelechi E — Personal Portfolio</title>
+    <meta property="og:title" content="Kelechi E — Portfolio" />
+    <meta
+      property="og:description"
+      content="Personal portfolio showcasing projects and contact details."
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+      :root {
+        --glass: rgba(255, 255, 255, 0.05);
+      }
+      .glass {
+        background: var(--glass);
+        backdrop-filter: blur(6px);
+      }
+    </style>
+  </head>
+  <body
+    class="antialiased text-slate-100 bg-gradient-to-b from-blue-700 via-blue-800 to-blue-900 min-h-screen"
+  >
+    <header class="max-w-6xl mx-auto p-6">
+      <nav
+        class="flex items-center justify-between"
+        aria-label="Main Navigation"
+      >
+        <a href="#home" class="text-white text-lg font-semibold tracking-tight"
+          >Kelechi E</a
+        >
+        <ul class="hidden md:flex gap-6 items-center text-slate-200">
+          <li><a href="#about" class="hover:underline">About</a></li>
+          <li><a href="#projects" class="hover:underline">Projects</a></li>
+          <li><a href="#contact" class="hover:underline">Contact</a></li>
+        </ul>
+        <button
+          class="md:hidden p-2 rounded-md glass"
+          id="menuToggle1"
+          aria-label="Toggle menu"
+        >
+          ☰
+        </button>
+      </nav>
+    </header>
+
+    <main
+      id="home"
+      class="max-w-6xl mx-auto p-6 grid grid-cols-1 md:grid-cols-2 gap-8 items-start"
+    >
+      <section aria-labelledby="hero1" class="space-y-6">
+        <h1 id="hero1" class="text-4xl sm:text-5xl font-extrabold">
+          Hi, I'm <span class="text-indigo-200">Kelechi</span>
+        </h1>
+        <p class="text-slate-200 text-lg max-w-prose">
+          Frontend developer & storyteller. I build accessible, responsive, and
+          SEO-friendly experiences. Below are selected projects and ways to
+          contact me.
+        </p>
+        <a
+          href="#projects"
+          class="inline-block mt-4 px-5 py-2 rounded-md bg-indigo-500 hover:bg-indigo-400 transition"
+          >See projects</a
+        >
+
+        <article id="about" class="mt-6 glass p-4 rounded-2xl shadow-lg">
+          <h2 class="text-xl font-semibold">About</h2>
+          <p class="mt-2 text-slate-200">
+            I specialise in frontend development, micro-interactions and
+            storytelling with code. This page uses semantic HTML and TailwindCSS
+            for compact, accessible markup.
+          </p>
+        </article>
+      </section>
+
+      <section
+        id="projects"
+        aria-labelledby="projects-heading"
+        class="space-y-6"
+      >
+        <h2 id="projects-heading" class="text-2xl font-semibold">
+          Selected projects
+        </h2>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <article
+            class="glass p-4 rounded-lg shadow hover:scale-102 transform transition"
+          >
+            <h3 class="font-semibold">Project A — Design System</h3>
+            <p class="text-sm text-slate-300">
+              A component-driven design system for internal products.
+            </p>
+            <a class="mt-3 inline-block text-xs underline" href="#"
+              >Read case study</a
+            >
+          </article>
+          <article
+            class="glass p-4 rounded-lg shadow hover:scale-102 transform transition"
+          >
+            <h3 class="font-semibold">Project B — eCommerce UI</h3>
+            <p class="text-sm text-slate-300">
+              Responsive checkout and product experience.
+            </p>
+            <a class="mt-3 inline-block text-xs underline" href="#"
+              >Read case study</a
+            >
+          </article>
+        </div>
+
+        <footer id="contact" class="mt-8 text-slate-300 text-sm">
+          © <span id="year1"></span> Kelechi E —
+          <a href="#" class="underline">Email</a>
+        </footer>
+      </section>
+    </main>
+
+    <script>
+      document.getElementById("year1").textContent = new Date().getFullYear();
+      document
+        .getElementById("menuToggle1")
+        .addEventListener("click", () => alert("Mobile menu placeholder"));
+    </script>
+  </body>
+</html>
